@@ -1,0 +1,7 @@
+Real-World problem -- Planning a trip
+
+Step 1 - Looking at a place to travel to
+Step 2 - See if it is within budget 
+Step 3 - Checking availability from companions 
+Step 4 - Bring in the resources wanted for your travels
+Step 5 - Arrange a means of transport to that destination 
